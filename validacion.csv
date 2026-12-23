@@ -1,0 +1,7 @@
+Modelo,Configuracion,ROC_AUC_validacion
+Regresión logística,1,0.7568980746068366
+Regresión logística,2,0.7569731743253826
+Random Forest,1,0.756749805517467
+Random Forest,2,0.7539981407993791
+MLP,1,0.7528924192395368
+MLP,2,0.752676771822512
